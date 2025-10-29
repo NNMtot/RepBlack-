@@ -1,0 +1,8 @@
+com/repblack/reproductor/modelo/Cancion.class
+com/repblack/reproductor/principal/Main.class
+com/repblack/reproductor/modelo/RecursoAudio.class
+com/repblack/reproductor/modelo/Reproductor.class
+com/repblack/reproductor/excepciones/ValidacionException.class
+com/repblack/reproductor/principal/Menu.class
+com/repblack/reproductor/modelo/ListaDeReproduccion.class
+com/repblack/reproductor/modelo/Album.class
